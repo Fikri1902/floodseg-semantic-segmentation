@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+data/
+datasets/
+results/
+checkpoints/
+*.pt
+*.pth
+.env
